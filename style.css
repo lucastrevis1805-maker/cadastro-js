@@ -1,0 +1,56 @@
+body {
+    background: linear-gradient(45deg, #4f94a8, #155e4d, #010202);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #f0f8ff;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    background-color: #d1ffff;
+    display: flex;
+    background: linear-gradient(45deg, #1d95b0, #193b3d, #000000);
+    justify-content: center;
+    font-family: "DynaPuff", system-ui;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    color: #f0ffff;
+}
+
+#link {
+    display: flex;
+
+    justify-content: end;
+    font-size: x-small;
+    color: #f0ffff;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+input {
+    border-radius: 4px;
+}
+
+button {
+    border-radius: 3px;
+}
+
+.cadastro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px
+}
+
+label {
+    color: #f0f8ff;
+}

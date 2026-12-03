@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h2>Criar conta</h2>
+    </header>
+
+    <nav>
+        <a href="../login/index.html" id="link">
+            Já possui uma conta? Clique aqui para fazer o login.
+        </a>
+    </nav>
+
+    <main>
+
+        <form class="cadastro" id="formCadastro">
+
+            <h3>Informe seus dados</h3>
+
+            <label for="nome">
+                Nome:
+                <input type="text" id="nome" name="nome" required placeholder="Digite seu nome">
+            </label>
+
+            <label for="email">
+                Email:
+                <input type="email" id="email" name="email" required placeholder="Digite seu email" maxlength="100">
+            </label>
+
+            <label for="password">
+                Senha:
+                <input type="password" id="password" name="password" required placeholder="Crie uma senha (mínimo 8)"
+                    minlength="8">
+            </label>
+
+            <label for="password2">
+                Confirme:
+                <input type="password" id="password2" name="password2" required placeholder="Confirme sua senha">
+            </label>
+
+            <label for="CPF">
+                Documento:
+                <input type="text" id="CPF" name="cpf" required placeholder="Informe seu RG/CPF" maxlength="11">
+            </label>
+
+            <label for="endereco">
+                Endereço:
+                <input type="text" id="endereco" name="endereco" required placeholder="Informe seu endereço">
+            </label>
+
+            <label for="cidade">
+                Cidade:
+                <input type="text" id="cidade" name="cidade" required placeholder="Informe sua cidade">
+            </label>
+
+            <label for="estado">
+                Estado:
+                <input type="text" id="estado" name="estado" required placeholder="Informe o Estado">
+            </label>
+
+            <label for="pais">
+                País:
+                <input type="text" id="pais" name="pais" required placeholder="Informe o país de origem">
+            </label>
+
+            <label for="nascimento">
+                Data de nascimento:
+                <input type="date" id="nascimento" name="nascimento" required>
+            </label>
+
+            <button type="button" onclick="cadastrarUsuario()">Finalizar Cadastro</button>
+
+        </form>
+
+    </main>
+
+</body>
+
+</html>
